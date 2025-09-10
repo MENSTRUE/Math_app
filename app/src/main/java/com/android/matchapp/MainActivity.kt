@@ -13,19 +13,13 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // enableEdgeToEdge() // Anda bisa hapus ini jika tidak ingin full-screen
         setContentView(R.layout.activity_main)
-
-        // Hapus atau sesuaikan listener insets jika tidak memakai edge-to-edge
-        // ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-        //     val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-        //     v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-        //     insets
-        // }
 
         val bottomNavigationView = findViewById<BottomNavigationView>(R.id.bottom_navigation)
 
-        // Tampilkan fragment pertama kali (HomeFragment)
+        // 🔑 Fix: paksa icon warna asli, bukan ditint
+        bottomNavigationView.itemIconTintList = null
+
         if (savedInstanceState == null) {
             replaceFragment(HomeFragment())
             bottomNavigationView.selectedItemId = R.id.nav_home
@@ -41,6 +35,7 @@ class MainActivity : AppCompatActivity() {
             true
         }
     }
+
 
     private fun replaceFragment(fragment: Fragment) {
         supportFragmentManager.beginTransaction()

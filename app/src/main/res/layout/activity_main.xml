@@ -27,6 +27,8 @@
         app:itemIconSize="40dp"
         app:itemRippleColor="@android:color/transparent"
         app:itemBackground="@drawable/bottom_nav_item_highlight"
-        />
+        app:itemIconTint="@null"
+    />
+
 
 </RelativeLayout>
