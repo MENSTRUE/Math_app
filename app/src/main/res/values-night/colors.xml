@@ -1,0 +1,5 @@
+<resources>
+    <color name="bottom_nav_card_bg">#1E1E1E</color> <!-- lebih terang dikit dari background #121212 -->
+    <color name="bottom_nav_highlight_true">#FFB685</color> <!-- lebih nyala di dark -->
+    <color name="bottom_nav_highlight_stroke">#FF8000</color> <!-- stroke juga lebih kuat -->
+</resources>

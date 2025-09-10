@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -11,24 +10,33 @@
         android:id="@+id/fragment_container"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_above="@+id/bottom_navigation" />
+        android:layout_above="@+id/bottom_nav_card" />
 
-    <com.google.android.material.bottomnavigation.BottomNavigationView
-        android:id="@+id/bottom_navigation"
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/bottom_nav_card"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
         android:layout_centerHorizontal="true"
         android:layout_margin="24dp"
-        android:background="@drawable/rounded_bottom_nav_background"
-        app:elevation="10dp"
-        app:labelVisibilityMode="unlabeled"
-        app:menu="@menu/bottom_nav"
-        app:itemIconSize="40dp"
-        app:itemRippleColor="@android:color/transparent"
-        app:itemBackground="@drawable/bottom_nav_item_highlight"
-        app:itemIconTint="@null"
-    />
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:cardUseCompatPadding="false"
+        app:cardBackgroundColor="@color/bottom_nav_card_bg"
+        app:strokeWidth="0dp">
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottom_navigation"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            app:menu="@menu/bottom_nav"
+            app:labelVisibilityMode="unlabeled"
+            app:itemIconSize="40dp"
+            app:itemRippleColor="@android:color/transparent"
+            app:itemBackground="@drawable/bottom_nav_item_highlight"
+            app:itemIconTint="@null" />
+    </com.google.android.material.card.MaterialCardView>
 
 
 </RelativeLayout>
