@@ -13,6 +13,10 @@
         <item name="bottomNavigationStyle">@style/App.BottomNavigationView</item>
         <item name="android:colorBackground">#121212</item>
         <item name="android:textColor">#FFFFFF</item>
+
+        <item name="android:statusBarColor">?android:attr/colorBackground</item>
+
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
     <style name="Theme.Matchapp" parent="Base.Theme.Matchapp" />

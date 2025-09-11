@@ -1,5 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
     <color name="bottom_nav_card_bg">#FFFFFF</color>
     <color name="bottom_nav_highlight_true">#FFE8D6</color>
     <color name="bottom_nav_highlight_stroke">#FF6A00</color>
+
+    <color name="orange_header">@color/bottom_nav_highlight_stroke</color>
+
+    <color name="chip_background_checked">@color/bottom_nav_highlight_stroke</color>
+    <color name="chip_stroke_checked">@color/bottom_nav_highlight_stroke</color>
+    <color name="chip_text_checked">@color/white</color>
+
+    <color name="chip_background_default">@color/bottom_nav_highlight_true</color>
+    <color name="chip_stroke_default">@color/bottom_nav_highlight_stroke</color>
+    <color name="chip_text_default">@color/bottom_nav_highlight_stroke</color>
+
 </resources>
